@@ -64,13 +64,14 @@
                 <input type="number" id="quantity" value="1" min="1">
                 <button onclick="increaseQuantity()">+</button>
             </div>
-            <button class="add-to-cart">Add to Bag</button>
+            <button class="add-to-cart" id="addToCartBtn">Add to Bag (<span id="cartCount">0</span>)</button>
+            <p id="cartStatus" aria-live="polite" style="margin-top: 0.5rem; font-size: 0.9rem;"></p>
 
             <!-- Promotional Section -->
             <div class="promotion">
                 <h3>Limited-Time Offer!</h3>
                 <p>Get an additional 10% off your first purchase when you sign up for our newsletter.</p>
-                <button class="promo-btn">Sign Up Now</button>
+                <button class="promo-btn" id="promoBtn">Sign Up Now</button>
             </div>
         </div>
     </div>
@@ -79,22 +80,6 @@
         <p>&copy; 2023 Timeless Watches. Crafted for Excellence.</p>
     </footer>
 
-    <script>
-        function changeImage(imageSrc) {
-            document.getElementById('main-image').src = imageSrc;
-        }
-
-        function increaseQuantity() {
-            const quantityInput = document.getElementById('quantity');
-            quantityInput.value = parseInt(quantityInput.value) + 1;
-        }
-
-        function decreaseQuantity() {
-            const quantityInput = document.getElementById('quantity');
-            if (parseInt(quantityInput.value) > 1) {
-                quantityInput.value = parseInt(quantityInput.value) - 1;
-            }
-        }
-    </script>
+    <script src="script.js" defer></script>
 </body>
 </html>
